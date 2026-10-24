@@ -1,0 +1,27 @@
+appId: com.novacraft.launcher
+productName: NovaCraft Launcher
+
+directories:
+  output: dist-installer
+
+files:
+  - out/**
+  - assets/**
+
+extraResources: []
+
+win:
+  icon: assets/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+
+nsis:
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  

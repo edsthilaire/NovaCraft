@@ -1,0 +1,20 @@
+appId: com.novacraft.launcher
+productName: NovaCraft Launcher
+
+directories:
+  output: dist-portable
+
+files:
+  - out/**
+  - assets/**
+
+win:
+  icon: assets/icon.ico
+  target:
+    - target: portable
+      arch:
+        - x64
+
+portable:
+  artifactName: NovaCraft-Launcher-Portable-${version}.${ext}
+  requestExecutionLevel: user
